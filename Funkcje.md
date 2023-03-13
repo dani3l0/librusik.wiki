@@ -1,4 +1,4 @@
-# Interfejs
+## Interfejs
 
 :cookie: **Ciasteczka** - nie zostaniesz wylogowany po zamknięciu przeglądarki.
 
@@ -22,9 +22,9 @@
 
 
 
-# Synergia
+## Synergia
 
-## Obsługiwane funkcje
+### Obsługiwane funkcje
 
 :notebook: **Oceny** - z niezależnym liczeniem średniej, działa nawet gdy szkoła to wyłączy.
 
@@ -45,7 +45,7 @@
 :school: **O szkole** - parę informacji o Twoim miejscu _nauki_.
 
 
-## Nieobsługiwane funkcje
+### Nieobsługiwane funkcje
 
 :outbox_tray: **Wysyłanie wiadomości** - da się zrobić, ale to dość sporo roboty i testowania.
 
