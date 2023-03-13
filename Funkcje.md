@@ -28,15 +28,22 @@
 
 :notebook: **Oceny** - z niezależnym liczeniem średniej, działa nawet gdy szkoła to wyłączy.
 
-:house_with_garden: **Dni wolne** - lista dni wolnych od szkoły.
+:calendar: **Plan lekcji** - z sumą wszystkich godzin w tygodniu. Pokazuje odwołane i zastępstwa.
+
+:mailbox_with_mail: **Czytanie wiadomości** - z pobieraniem załączników.
+
+:bar_chart: **Obecności** - z wyliczaniem frekwencji na każdym przedmiocie podzielonym na semestry
+
+:memo: **Sprawdziany** - z odliczaniem ile dni do następnego.
+
+:house_with_garden: **Dni wolne** - lista dni wolnych od szkoły. Też z odliczaniem do następnego.
 
 :teacher: **Nieobecności nauczycieli** - lista od kiedy do kiedy nie ma poszczególnych nauczycieli.
 
 :family: **Zebrania** - co, gdzie, kiedy i jak.
 
-:mailbox_with_mail: **Czytanie wiadomości** - z pobieraniem załączników.
-
 :school: **O szkole** - parę informacji o Twoim miejscu _nauki_.
+
 
 ## Nieobsługiwane funkcje
 
@@ -44,7 +51,7 @@
 
 :100: **Punkty** - nie miałem ich w szkole.
 
-:memo: **Prace domowe** - nie były na tyle używane, aby je implementować.
+:house: **Prace domowe** - nie były na tyle używane, aby je implementować.
 
 :mega: **Ogłoszenia** - mało przydatne, i raczej rzadko używane.
 
