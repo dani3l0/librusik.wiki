@@ -1,4 +1,4 @@
-# Wymagania
+## Wymagania
 
 :computer: **uruchamiający się komputer** - może być nawet najgorszy kartofel
 
@@ -7,7 +7,7 @@
 :hammer: **oprogramowanie: `python3` i `pip`, `git`**
 
 
-# Pobieranie i instalacja
+## Pobieranie i instalacja
 
 1. Najpierw należy pobrać źródło Librusika:
 ```
@@ -20,7 +20,7 @@ pip install -r requirements.txt
 ```
 
 
-# Uruchomienie
+## Uruchomienie
 
 Wystarczy uruchomić plik `librusik.py`:
 ```
@@ -34,7 +34,7 @@ Jeśli się udało, możesz śmiało przejść do [Konfiguracji](Konfiguracja).
 **Jeśli używasz Linuxa**, sprawdź plik `librusik.service`. To config usługi do `systemd`, który pozwoli uruchomić Librusika w tle.
 
 
-# Aktualizacja
+## Aktualizacja
 
 To spowoduje cofnięcie Twoich wszystkich zmian w kodzie źródłowym.
 ```
