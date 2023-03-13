@@ -1,4 +1,0 @@
-- [:house: Główna](.)
-- [:question: Funkcje](features)
-- [:rocket: Instalacja](installation)
-- [:wrench: Konfiguracja](configuration)
