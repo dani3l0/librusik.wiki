@@ -36,7 +36,7 @@ Jeśli się udało, możesz śmiało przejść do [Konfiguracji](Konfiguracja).
 
 ## Aktualizacja
 
-To spowoduje cofnięcie Twoich wszystkich zmian w kodzie źródłowym.
+:warning: To spowoduje cofnięcie Twoich wszystkich zmian w kodzie źródłowym. :warning: 
 ```
 git reset --hard
 ```
