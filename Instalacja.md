@@ -31,10 +31,12 @@ python3 librusik.py
 
 Jeśli się udało, możesz śmiało przejść do [Konfiguracji](Konfiguracja).
 
+**Jeśli używasz Linuxa**, sprawdź plik `librusik.service`. To config usługi do `systemd`, który pozwoli uruchomić Librusika w tle.
+
 
 # Aktualizacja
 
-To spowoduje cofnięcie Twoich wszystkich zmian w kodzie źródłowym. **Jeśli niczego nie ruszałeś, pomiń ten krok.**
+To spowoduje cofnięcie Twoich wszystkich zmian w kodzie źródłowym.
 ```
 git reset --hard
 ```
