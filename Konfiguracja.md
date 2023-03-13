@@ -1,4 +1,4 @@
-# Panel
+## Panel
 
 Panel to strona zarządzająca całym Librusikiem. Dzięki niemu można:
 
@@ -13,7 +13,7 @@ Aby wejść w Panel przejdź do [localhost:7777/panel](http://localhost:7777/pan
 Interfejs jest na tyle prosty, że konfiguracja nie powinna sprawiać problemów.
 
 
-# Ręcznie
+## Ręcznie
 
 Przy pierwszym uruchomieniu Librusik tworzy folder `data`. Tam znajduje się plik konfiguracyjny o nazwie `config.json`.
 Otwórz go dowolnym edytorem tekstu i edytuj poniższe klucze wg swoich upodobań.
