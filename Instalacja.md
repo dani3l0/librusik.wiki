@@ -30,3 +30,19 @@ python3 librusik.py
 **Librusik powinien słuchać na [localhost:7777](http://localhost).**
 
 Jeśli się udało, możesz śmiało przejść do [Konfiguracji](Konfiguracja).
+
+
+# Aktualizacja
+
+To spowoduje cofnięcie Twoich wszystkich zmian w kodzie źródłowym. **Jeśli niczego nie ruszałeś, pomiń ten krok.**
+```
+git reset --hard
+```
+
+**Polecenie na pobranie najnowszej wersji Librusika:**
+
+```
+git pull
+```
+
+Po aktualizacji, należy oczywiście zrestartować Librusika.
