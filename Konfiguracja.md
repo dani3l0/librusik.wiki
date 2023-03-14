@@ -8,7 +8,7 @@ Panel to strona zarządzająca całym Librusikiem. Dzięki niemu można:
 
 :information_source: **Podejrzeć parę informacji** - tj. sprzęt i wykorzystanie dysku.
 
-Aby wejść w Panel przejdź do [localhost:7777/panel](http://localhost:7777/panel) oraz wpisz login i hasło. Domyślne to `admin` i `admin`. **Koniecznie je zmień!**
+Aby wejść w Panel po prostu kliknij na nagłówek **Librusik** lub ręcznie przejdź do [localhost:7777/panel](http://localhost:7777/panel) oraz wpisz login i hasło. Domyślne to `admin` i `admin`. :warning::warning::warning: **Koniecznie je zmień!** :warning::warning::warning:
 
 Interfejs jest na tyle prosty, że konfiguracja nie powinna sprawiać problemów.
 
