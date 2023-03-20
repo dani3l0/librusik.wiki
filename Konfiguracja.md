@@ -1,3 +1,4 @@
+
 ## Panel
 
 Panel to strona zarządzająca całym Librusikiem. Dzięki niemu można:
@@ -18,38 +19,25 @@ Interfejs jest na tyle prosty, że konfiguracja nie powinna sprawiać problemów
 Przy pierwszym uruchomieniu Librusik tworzy folder `data`. Tam znajduje się plik konfiguracyjny o nazwie `config.json`.
 Otwórz go dowolnym edytorem tekstu i edytuj poniższe klucze wg swoich upodobań.
 
-Później ten śmietnik ogarnę
+:information_source: Zwykle ręczne edytowanie nie jest konieczne gdy dane funkcje są dostępne w Panelu.
 
-**Config keys explained:**
+:triangular_flag_on_post: **Każda wprowadzona ręcznie zmiana wymaga restartu Librusika**
 
-`enable_registration` - enable registration of new users
-
-`max_users` - how many users can be registered on your instance
-
-`name` - an username required to log into Panel
-
-`passwd` - SHA-256 hashed password for Panel
-
-`port` - HTTP port Librusik is listening on
-
-`subdirectory` - an absolute path for running under reverse proxy (like nginx), I guess it's still broken
-
-`readable_db` - if set to `true`, database contents will be stored as multi-line, human-readable JSON (results will appear upon first database write)
-
-`notice` - text, which is shown as admin notice on Home page, for all users. Set `null` or `false` to disable. Markdown-style links are supported. Be careful with HTML special chars like `<` and `>`
-
-`ssl` - whether to enable HTTPS or not
-
-`pubkey` - path to public key used for HTTPS
-
-`privkey` - path to private key used for HTTPS
-
-`contact_uri` - URI where user can contact you. By default, it is parsed as email, but if you provide some social with `://` it will be treated as a standard link.
-
-`enable_tiers` - when `true`, Librusik will show a special UI for managing available features for each user.
-
-`tiers_text` - a bottom text shown below tier list in _Settings -> Upgrade tier_. Be careful with HTML special chars like `<` and `>`
-
-`tiers_requirements` - a list of requirements for each tier. Those will be shown under _Settings -> Upgrade tier_. Be careful with HTML special chars like `<` and `>`
-
-`debug` - enables/disables some verbose information (like aiohttp exceptions) and stuff related to debugging.
+| Klucz               | Typ wartości      | Opis      | w Panelu
+|---------------------|-------------------|----------------------|----------------|
+| `enable_registration` | `boolean` | Określa czy możliwość rejestracji nowych użytkowników jest włączona | :heavy_check_mark: 
+| `max_users` | `integer` | Określa maksymalną liczbę zarejestrowanych osób | :heavy_check_mark: 
+| `name` | `string` | Nazwa użytkownika w Panelu. | :heavy_check_mark: 
+| `passwd` | `string`| Hasło do Panela, zashashowane przy użyciu `SHA-256` | :heavy_check_mark: 
+| `port` | `integer` | Port HTTP(s) na którym ma być uruchomiony Librusik | :heavy_multiplication_x: 
+| `subdirectory` | `string` | Absolutna ścieżka pozwalająca na ustawienie reverse proxy (jak nginx), nie rusz. Funkcja nie jest stabilna. Ustaw tylko jeśli musisz. | :heavy_multiplication_x: 
+| `readable_db` | `bool` | Jeśli true, plik `database.json` (ten z użytkownikami) zostanie zapisany w czytelny sposób w wielu linijkach zamiast w jednej. **Zapisz coś do bazy, aby zobaczyć zmiany** - może to być zmiana jakiegoś ustawienia | :heavy_multiplication_x: 
+| `notice` | `false` lub `string` | Tekst, który jest widoczny w `Home` dla wszystkich użytkowników. Ustaw `false` lub `null` aby wyłączyć komunikat. Linki w markdown są obsługiwane. **Uważaj na znaki `> < &`**, ponieważ mogą zepsuć strukturę strony. | :heavy_check_mark: 
+| `ssl` | `bool` | Określa czy HTTPS ma być włączony; Aby HTTPS działał poprawnie potrzebne są certyfikaty. | :heavy_multiplication_x: 
+| `pubkey` | `string` | Ścieżka do certyfikatu używanego do HTTPS. Ignorowane jeśli `ssl` = `false`. | :heavy_multiplication_x: 
+| `privkey` | `string` | Ścieżka do klucza prywatnego certyfikatu do HTTPS. Ignorowane jeśli `ssl` = `false`. | :heavy_multiplication_x: 
+| `contact_uri` | `string` | Adres kontaktowy do administratora Librusika (czyli najpewniej Ciebie). Domyślnie to pole jest traktowane jako email, ale wartość zawierająca `://` będzie traktowana jako link, np. do Twojego profilu na social media. | :heavy_check_mark: 
+| `enable_tiers` | `bool` | Włącza fukncję zarządzającą dostępem do określonych funkcji dla każdego użytkownika. Przydatne w filtrowaniu osób których nie znasz i które Cię olewają. | :heavy_check_mark: 
+| `tiers_text` | `string` | Tekst pokazywany na samym dole w ustawieniach po kliknięciu `Upgrade tier`. Dobre miejsce na powód dlaczego Tiers są włączone. Linki w markdown są obsługiwane. **Uważaj na znaki `> < &`**, ponieważ mogą zepsuć strukturę strony. | :heavy_check_mark: 
+| `tiers_requirements` | `object` z kluczami typu `string`| Lista wymagań na każdy tier. **Nie wpisuj tu wymagań pieniężnych, bo nie do tego to służy.** Wymagania mają być prostymi czynnościami do wykonania tj. rozwiązanie łamigłówki na wyższy tier. Linki w markdown są obsługiwane. **Uważaj na znaki `> < &`**, ponieważ mogą zepsuć strukturę strony. | :heavy_check_mark: 
+| `debug` | `bool` | Określa czy debugowanie jest włączone. Produkcja: `false`. Modyfikacje kodu: `true`. | :heavy_multiplication_x: 
