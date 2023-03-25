@@ -33,6 +33,7 @@ Otwórz go dowolnym edytorem tekstu i edytuj poniższe klucze wg swoich upodoba�
 | `subdirectory` | `string` | Absolutna ścieżka pozwalająca na ustawienie reverse proxy (jak nginx), nie rusz. Funkcja nie jest stabilna. Ustaw tylko jeśli musisz. | :heavy_multiplication_x: 
 | `readable_db` | `bool` | Jeśli true, plik `database.json` (ten z użytkownikami) zostanie zapisany w czytelny sposób w wielu linijkach zamiast w jednej. **Zapisz coś do bazy, aby zobaczyć zmiany** - może to być zmiana jakiegoś ustawienia | :heavy_multiplication_x: 
 | `notice` | `false` lub `string` | Tekst, który jest widoczny w `Home` dla wszystkich użytkowników. Ustaw `false` lub `null` aby wyłączyć komunikat. Linki w markdown są obsługiwane. **Uważaj na znaki `> < &`**, ponieważ mogą zepsuć strukturę strony. | :heavy_check_mark: 
+| `check_browser` | `bool` | Sprawdza czy klient jest przeglądarką. Raczej nie ma powodu, aby to było wyłączone. | :heavy_multiplication_x: 
 | `ssl` | `bool` | Określa czy HTTPS ma być włączony; Aby HTTPS działał poprawnie potrzebne są certyfikaty. | :heavy_multiplication_x: 
 | `pubkey` | `string` | Ścieżka do certyfikatu używanego do HTTPS. Ignorowane jeśli `ssl` = `false`. | :heavy_multiplication_x: 
 | `privkey` | `string` | Ścieżka do klucza prywatnego certyfikatu do HTTPS. Ignorowane jeśli `ssl` = `false`. | :heavy_multiplication_x: 
