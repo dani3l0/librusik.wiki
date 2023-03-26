@@ -31,6 +31,7 @@ Otwórz go dowolnym edytorem tekstu i edytuj poniższe klucze wg swoich upodoba�
 | `max_users` | `integer` | Określa maksymalną liczbę zarejestrowanych osób | :heavy_check_mark: 
 | `name` | `string` | Nazwa użytkownika w Panelu. | :heavy_check_mark: 
 | `passwd` | `string`| Hasło do Panela, zashashowane przy użyciu `SHA-256` | :heavy_check_mark: 
+| `listen_address` | `string` | Adres IP na którym ma słuchać Librusik; `0.0.0.0` słucha na wszystkich interfejsach; `127.0.0.1` słucha na localhost i apka nie będzie dostępna po LANie | :heavy_multiplication_x: 
 | `port` | `integer` | Port HTTP(s) na którym ma być uruchomiony Librusik | :heavy_multiplication_x: 
 | `subdirectory` | `string` | Absolutna ścieżka pozwalająca na ustawienie reverse proxy (jak nginx), nie rusz. Funkcja nie jest stabilna. Ustaw tylko jeśli musisz. | :heavy_multiplication_x: 
 | `readable_db` | `bool` | Jeśli true, plik `database.json` (ten z użytkownikami) zostanie zapisany w czytelny sposób w wielu linijkach zamiast w jednej. **Zapisz coś do bazy, aby zobaczyć zmiany** - może to być zmiana jakiegoś ustawienia | :heavy_multiplication_x: 
