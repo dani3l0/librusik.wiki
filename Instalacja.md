@@ -27,11 +27,13 @@ Wystarczy uruchomić plik `librusik.py`:
 python3 librusik.py
 ```
 
-**Librusik powinien słuchać na [localhost:7777](http://localhost).**
+**Setup wizard może być pominięty poprzez parametr `--skip-wizard`** - wtedy użyta zostanie domyślna konfiguracja:
 
-Jeśli się udało, możesz śmiało przejść do [Konfiguracji](Konfiguracja).
+```
+python3 librusik.py --skip-wizard
+```
 
-**Jeśli używasz Linuxa**, sprawdź plik `librusik.service`. To config usługi do `systemd`, który pozwoli uruchomić Librusika w tle.
+Jeśli wszystko się udało, możesz śmiało przejść do [Konfiguracji](Konfiguracja).
 
 
 ## Aktualizacja
